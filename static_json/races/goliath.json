@@ -1,0 +1,74 @@
+{
+    "type": "race",
+    "id": 14,
+    "name": "Goliath",
+    "description": "At the highest mountain peaks dwell the reclusive goliaths, wandering a bleak realm of rock, wind, and cold. Their bodies look as if they are carved from mountain stone and give them great physical power. Their hearts are infused with the cold regard of their frigid realm, leaving each goliath with the responsibility to earn a place in the tribe or die trying.",
+    "features": [
+        {
+            "id": "goliath-asi-str-2",
+            "name": "Ability Score Increase (STR +2)",
+            "description": "Your Strength score increases by 2.",
+            "feature_type": "passive",
+            "trigger": "onAdd"
+        },
+        {
+            "id": "goliath-asi-con-1",
+            "name": "Ability Score Increase (CON +1)",
+            "description": "Your Constitution score increases by 1.",
+            "feature_type": "passive",
+            "trigger": "onAdd"
+        },
+        {
+            "id": "speed-30-goliath",
+            "feature_name": "Speed",
+            "description": "Your base walking speed is 30 feet.",
+            "feature_type": "passive",
+            "trigger": "onAdd"
+        },
+        {
+            "id": "goliath-natural-athlete",
+            "feature_name": "Natural Athlete",
+            "description": "You gain proficiency in the Athletics skill.",
+            "feature_type": "passive",
+            "subtype": "prof_addition",
+            "prof_to_add": [
+                { "skills": ["Athletics"] }
+            ],
+            "trigger": "onAdd"
+        },
+        {
+            "id": "stones-endurance",
+            "feature_name": "Stone's Endurance",
+            "description": "You can focus yourself to occasionally shrug off injury. When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled, and reduce the damage by that total. After you use this trait, you can't use it again until you finish a short or long rest.",
+            "feature_type": "passive",
+            "subtype": "resource",
+            "uses": 1,
+            "trigger": "onAdd"
+        },
+        {
+            "id": "powerful-build",
+            "feature_name": "Powerful Build",
+            "description": "You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.",
+            "feature_type": "passive",
+            "trigger": "onAdd"
+        },
+        {
+            "id": "mountain-born",
+            "feature_name": "Mountain Born",
+            "description": "You have resistance to cold damage. You're also acclimated to high altitude, including elevations above 20,000 feet.",
+            "feature_type": "passive",
+            "trigger": "onAdd"
+        },
+        {
+            "id": "goliath-lang",
+            "feature_name": "Languages",
+            "description": "You can speak, read, and write Common and Giant.",
+            "feature_type": "passive",
+            "subtype": "prof_addition",
+            "prof_to_add": [
+                { "lang_prof": ["Common", "Giant"] }
+            ],
+            "trigger": "onAdd"
+        }
+    ]
+}

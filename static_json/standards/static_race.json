@@ -8,6 +8,7 @@
             "id": null,
             "name": null,
             "description": null,
+            "feature_type": null,
             "trigger": null
         }
     ]
